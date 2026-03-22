@@ -1,0 +1,40 @@
+{
+  "template_id": "springer_journal",
+  "template_name": "Springer 期刊论文模板",
+  "school": "通用",
+  "template_type": "期刊论文",
+  "tags": ["Springer", "SCI", "英文期刊", "国际"],
+  "version": "1.0",
+  "format_spec": {
+    "title": {
+      "font": "Times New Roman",
+      "size": "14pt",
+      "bold": true
+    },
+    "author": {
+      "font": "Times New Roman",
+      "size": "10pt"
+    },
+    "abstract": {
+      "font": "Times New Roman",
+      "size": "9pt",
+      "length": "100-250 words"
+    },
+    "body": {
+      "font": "Times New Roman",
+      "font_size": "10pt",
+      "line_spacing": "single or 1.5"
+    },
+    "heading": {
+      "level1": {"font": "ALL CAPS", "size": "12pt", "bold": true},
+      "level2": {"font": "Capitalize Each Word", "size": "11pt", "bold": true}
+    },
+    "reference": {
+      "style": "Springer",
+      "format": "numbered",
+      "font": "Times New Roman",
+      "font_size": "9pt"
+    }
+  },
+  "notes": "Springer官方模板"
+}

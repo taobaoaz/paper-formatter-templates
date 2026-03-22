@@ -1,0 +1,35 @@
+{
+  "template_id": "sysu_thesis",
+  "template_name": "中山大学学位论文模板",
+  "school": "中山大学",
+  "template_type": "学位论文",
+  "level": ["本科", "硕士", "博士"],
+  "tags": ["985", "211", "中山大学", "SYSU"],
+  "version": "1.0",
+  "format_spec": {
+    "cover": {
+      "logo_position": "居中上方",
+      "title_font": "黑体",
+      "title_size": "二号"
+    },
+    "declaration": {
+      "type": "学位论文原创性声明",
+      "position": "摘要之前"
+    },
+    "body": {
+      "font": "宋体",
+      "font_size": "小四号",
+      "line_spacing": "1.5倍"
+    },
+    "heading": {
+      "level1": {"font": "黑体", "size": "三号", "bold": true},
+      "level2": {"font": "黑体", "size": "四号", "bold": true},
+      "level3": {"font": "宋体", "size": "小四号", "bold": true}
+    },
+    "reference": {
+      "style": "GB/T 7714-2015",
+      "title": "参考文献"
+    }
+  },
+  "notes": "中山大学学位论文模板"
+}

@@ -1,0 +1,40 @@
+{
+  "template_id": "ieee_conference",
+  "template_name": "IEEE 会议论文模板",
+  "school": "通用",
+  "template_type": "会议论文",
+  "tags": ["IEEE", "会议论文", "国际会议", "LaTeX"],
+  "version": "1.0",
+  "format_spec": {
+    "title": {
+      "font": "Times New Roman",
+      "size": "24pt",
+      "bold": true
+    },
+    "author": {
+      "font": "Times New Roman",
+      "size": "10pt"
+    },
+    "abstract": {
+      "font": "Times New Roman",
+      "size": "9pt",
+      "header": "Abstract",
+      "keywords": "Index Terms"
+    },
+    "body": {
+      "font": "Times New Roman",
+      "font_size": "10pt",
+      "line_spacing": "single"
+    },
+    "heading": {
+      "level1": {"font": "ALL CAPS", "size": "12pt", "bold": true},
+      "level2": {"font": "Capitalize Each Word", "size": "11pt", "bold": true}
+    },
+    "reference": {
+      "style": "IEEE",
+      "format": "numbered",
+      "font_size": "8pt"
+    }
+  },
+  "notes": "IEEE官方会议模板"
+}

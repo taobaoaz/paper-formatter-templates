@@ -1,0 +1,40 @@
+{
+  "template_id": "nature_journal",
+  "template_name": "Nature 期刊论文模板",
+  "school": "通用",
+  "template_type": "期刊论文",
+  "tags": ["Nature", "SCI", "顶级期刊", "国际"],
+  "version": "1.0",
+  "format_spec": {
+    "title": {
+      "font": "Arial",
+      "size": "18pt",
+      "bold": true
+    },
+    "author": {
+      "font": "Arial",
+      "size": "10pt"
+    },
+    "abstract": {
+      "font": "Arial",
+      "size": "10pt",
+      "length": "150 words max"
+    },
+    "body": {
+      "font": "Arial",
+      "font_size": "10pt",
+      "line_spacing": "double"
+    },
+    "heading": {
+      "level1": {"font": "Arial", "size": "14pt", "bold": true},
+      "level2": {"font": "Arial", "size": "12pt", "bold": true}
+    },
+    "reference": {
+      "style": "Nature",
+      "format": "superscript numbers",
+      "font": "Arial",
+      "font_size": "9pt"
+    }
+  },
+  "notes": "Nature官方模板"
+}
