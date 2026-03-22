@@ -1,0 +1,52 @@
+{
+  "template_id": "cn_journal_gbt7714",
+  "template_name": "中国学术期刊（中文核心期刊）论文模板",
+  "school": "通用",
+  "template_type": "期刊论文",
+  "tags": ["核心期刊", "中文期刊", "GB/T 7714", "通用"],
+  "version": "1.0",
+  "format_spec": {
+    "title": {
+      "font": "黑体",
+      "size": "二号",
+      "bold": true,
+      "max_lines": 2
+    },
+    "author": {
+      "font": "楷体",
+      "size": "小四号",
+      "affiliation_format": "单位(城市 邮编)"
+    },
+    "abstract": {
+      "font": "宋体",
+      "size": "五号",
+      "length": "200-300字",
+      "keywords": "3-8个关键词"
+    },
+    "body": {
+      "font": "宋体",
+      "font_size": "五号",
+      "line_spacing": "1.5倍或固定20pt"
+    },
+    "heading": {
+      "level1": {"font": "黑体", "size": "四号", "bold": true},
+      "level2": {"font": "宋体", "size": "五号", "bold": true}
+    },
+    "reference": {
+      "style": "GB/T 7714-2015",
+      "format": "顺序编码制",
+      "title": "参考文献"
+    },
+    "figure": {
+      "caption_font": "宋体",
+      "caption_size": "五号",
+      "position": "图下方居中"
+    },
+    "table": {
+      "caption_font": "宋体",
+      "caption_size": "五号",
+      "position": "表上方"
+    }
+  },
+  "notes": "适用于国内大多数中文核心期刊"
+}

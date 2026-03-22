@@ -1,0 +1,35 @@
+{
+  "template_id": "cn_conference",
+  "template_name": "中国学术会议论文模板",
+  "school": "通用",
+  "template_type": "会议论文",
+  "tags": ["中文会议", "会议论文", "通用"],
+  "version": "1.0",
+  "format_spec": {
+    "title": {
+      "font": "黑体",
+      "size": "三号",
+      "bold": true
+    },
+    "author": {
+      "font": "宋体",
+      "size": "五号",
+      "affiliation_format": "单位"
+    },
+    "abstract": {
+      "font": "宋体",
+      "size": "小五号",
+      "header": "摘要"
+    },
+    "body": {
+      "font": "宋体",
+      "font_size": "五号",
+      "line_spacing": "1.5倍"
+    },
+    "reference": {
+      "style": "GB/T 7714-2015",
+      "title": "参考文献"
+    }
+  },
+  "notes": "适用于国内学术会议"
+}

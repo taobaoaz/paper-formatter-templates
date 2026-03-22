@@ -1,0 +1,38 @@
+{
+  "template_id": "tsinghua_thesis",
+  "template_name": "清华大学学位论文模板",
+  "school": "清华大学",
+  "template_type": "学位论文",
+  "level": ["本科", "硕士", "博士"],
+  "tags": ["985", "清华大学", "清华"],
+  "version": "1.0",
+  "source": "https://github.com/tongjz/tsinghua-thesis",
+  "format_spec": {
+    "cover": {
+      "logo_position": "左上角",
+      "title_font": "黑体",
+      "title_size": "二号",
+      "school_name": "清华大学"
+    },
+    "declaration": {
+      "type": "独创性声明与论文使用授权说明",
+      "position": "摘要之前"
+    },
+    "body": {
+      "font": "宋体",
+      "font_size": "小四号",
+      "line_spacing": "1.5倍",
+      "character_spacing": "标准"
+    },
+    "heading": {
+      "level1": {"font": "黑体", "size": "三号", "bold": true, "center": false},
+      "level2": {"font": "黑体", "size": "四号", "bold": true},
+      "level3": {"font": "宋体", "size": "小四号", "bold": true}
+    },
+    "reference": {
+      "style": "GB/T 7714-2015",
+      "title": "参考文献"
+    }
+  },
+  "notes": "清华大学官方Word模板"
+}

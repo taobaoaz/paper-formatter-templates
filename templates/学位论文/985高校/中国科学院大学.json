@@ -1,0 +1,45 @@
+{
+  "template_id": "ucasthesis",
+  "template_name": "中国科学院大学学位论文模板",
+  "school": "中国科学院大学",
+  "template_type": "学位论文",
+  "level": ["本科", "硕士", "博士"],
+  "tags": ["985", "UCAS", "国科大", "中科院"],
+  "version": "1.0",
+  "author": "mohuangrui",
+  "source": "https://github.com/mohuangrui/ucasthesis",
+  "format_spec": {
+    "cover": {
+      "logo_position": "居中上方",
+      "title_font": "黑体",
+      "title_size": "二号",
+      "school_name_position": "论文题目下方"
+    },
+    "declaration": {
+      "type": "原创性声明",
+      "position": "摘要之前"
+    },
+    "body": {
+      "font": "宋体",
+      "font_size": "小四号",
+      "line_spacing": "1.5倍",
+      "paragraph_spacing": "段前0pt, 段后6pt"
+    },
+    "heading": {
+      "level1": {"font": "黑体", "size": "三号", "bold": true, "numbering": "第X章"},
+      "level2": {"font": "黑体", "size": "四号", "bold": true, "numbering": "X.X"},
+      "level3": {"font": "宋体", "size": "小四号", "bold": true},
+      "level4": {"font": "宋体", "size": "小四号", "bold": false}
+    },
+    "reference": {
+      "style": "GB/T 7714-2015",
+      "title": "参考文献",
+      "position": "论文正文之后"
+    },
+    "acknowledgement": {
+      "title": "致谢",
+      "position": "参考文献之后"
+    }
+  },
+  "notes": "LaTeX模板，可转换为Word格式"
+}

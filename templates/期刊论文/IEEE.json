@@ -1,0 +1,57 @@
+{
+  "template_id": "ieee_journal",
+  "template_name": "IEEE 期刊论文模板",
+  "school": "通用",
+  "template_type": "期刊论文",
+  "tags": ["IEEE", "SCI", "英文期刊", "国际"],
+  "version": "1.0",
+  "format_spec": {
+    "title": {
+      "font": "Times New Roman",
+      "size": "24pt",
+      "bold": true,
+      "all_caps": false
+    },
+    "author": {
+      "font": "Times New Roman",
+      "size": "10pt",
+      "affiliation_format": "superscript numbers"
+    },
+    "abstract": {
+      "font": "Times New Roman",
+      "size": "9pt",
+      "header": "Abstract",
+      "length": "150-250 words",
+      "keywords_header": "Index Terms"
+    },
+    "body": {
+      "font": "Times New Roman",
+      "font_size": "10pt",
+      "line_spacing": "single",
+      "columns": "two-column for some journals"
+    },
+    "heading": {
+      "level1": {"font": "ALL CAPS", "size": "12pt", "bold": true},
+      "level2": {"font": "Capitalize Each Word", "size": "10pt", "bold": true},
+      "level3": {"font": "Times New Roman", "size": "10pt", "bold": "italic"}
+    },
+    "reference": {
+      "style": "IEEE",
+      "format": "numbered",
+      "title": "References",
+      "font": "Times New Roman",
+      "font_size": "8pt"
+    },
+    "figure": {
+      "caption_font": "Times New Roman",
+      "caption_size": "8pt",
+      "position": "below figure"
+    },
+    "table": {
+      "caption_font": "Times New Roman",
+      "caption_size": "8pt",
+      "position": "above table"
+    }
+  },
+  "notes": "IEEE官方模板，适用于大多数IEEE期刊"
+}
